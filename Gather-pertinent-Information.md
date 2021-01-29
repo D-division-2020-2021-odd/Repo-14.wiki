@@ -1,5 +1,5 @@
 # 1. Problem definition
-##  ### 1.1 Need statement 
+## 1.1 Need statement 
  
 Automatic metal sorting machine, now a days people are trying to make the work less so to separate metals ant other products.
 ### 1.2  Question and answer
