@@ -1,4 +1,5 @@
 |Sl.no|	Question |Answer |Objective\function\constraint|
+|-----|-------|----|-----|
 |1.| Should the machine be automatic or manual ?| The machine should be semiautomatic|	Objective|
 |2.| Which type of materials to be sorted specifically ?| screws |Function|
 |3.| Machine should be fixed or portable ?| Portable| Objective|
