@@ -1,6 +1,6 @@
 
 CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
-# 3.1 Establishing functions
+#  Establishing functions
                                 Table no.1 List of all identified functions
 |SI no.| Function|
 |-----|------|
@@ -13,9 +13,16 @@ CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 |7.|Display the data|
 |8.|OFF the machine|
 
-# 3.2 FUNCTIONAL TREE
+#  FUNCTIONAL TREE
 ![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/Capture.PNG?raw=true)
 
 ##  FUNCTIONAL CLUSTERING
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/CA%202.PNG?raw=true)
+|SI no| Sub Systems Identified |
+|----|-----|
+|1.|Handling unit|
+|2.|Sorting unit|
+|3.|indication unit|
+
+##  Establishing means -Morphological Chart
