@@ -16,7 +16,7 @@
 |Srl no.| Observation from surveys| Requirements|
 |----|-----|-----|
 |1.| Weight of machine|	should be as minimum as possible for easy transportation|
-|2.| durability	|The machine should work fine for 5 hours |
+|2.| durability	|The machine should work fine for 3 hours |
 |3.| Cost |Should be built within 4000  budget|
 |4.| Materials to be used |Materials used to build, must be non toxic and light weight|
 |5.| User interface |Easy to use (semiautomatic)|
@@ -25,29 +25,28 @@
                                             Table 3 : Objectives identified 
 |Srl no.| Objectives|
 |----|----|
-|1.| Machine should be portable|
-|2.| Machine should be semi-automatic|
-|3.| Machine should be user-friendly|
-|4.| Machine should be compact|
-
+|1.| Portable|
+|2.| Semi-automatic|
+|3.| User-friendly|
+|4.| Compact|
+5.  Accurate result
 ## Problem definition version 1.1
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal and copper according to size and weight
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal and also display the quantity of metal sorted.
 
 ## 2.4 Identified constraints
                                           Table no. 4 Identified Constraints
 |Srl no.| Constraints|
 |----|------|
-|1.| Machine should weigh around 3 kg|
-|2.| Dimension : 1.7 cubic ft|
-|3.| materials used Should be light weight|
-|4.| Should work fine for 5 hours use|
-|5.| Should sort 5 screws at a time|
-|6.| Materials used must be harmless|
+|1.| Machine should weigh within 3 kg|
+|2.| Dimension : 1.5 cubic ft|
+
+|3.| Cost must be within 4000
+|4.| Materials used must be harmless|
 
 ## Problem definition version 1.2
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal according to size. it should weigh 5 kg .Should be of 1.7-1.9 cubic feet dimensions . The materials used should be light weight .The machine must be built by harmless materials .It should have a less runtime for machine launch and The machine should work fine for 5 hours continuous usage
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal. It should weigh within 3 kg so that it can be easily carried .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight so that it shouldn't be heavy.The materials used must harmless .It should process and give result in less and specied time.
 
 ## 2.5 Establish function
                                         Table no. 5 Identified functions
@@ -62,4 +61,4 @@ Design a semi-automatic metal sorting machine which is portable, compact, easy t
 
 ## Problem definition version 1.3
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal according to size. It should weigh 2 kg .Should be of 1.5-1.6 cubic feet dimensions . The materials used should be light weight .The machine must be built by harmless materials .It should have a less runtime for machine launch and The machine should work fine for 2 hours straight usage .It should be able to hold ,sense metals and also should be able to move metals in\out the machine . should sort at lest 7 at a time . Should also hold the sorted metals & copper in different compartment each with a display for each to show no. of metal in them.
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal according to size. It should weigh 2 kg .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight .The machine must be built by harmless materials .It should sort and display the quantity of sorted metal in less time.The machine should work fine for 2 hours straight usage .It will hold ,sense, sort metals and also should be able to process metals in\out the machine . It should also collect the sorted metal in different compartment and should display the quantity of metal sorted.
