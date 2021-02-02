@@ -17,9 +17,8 @@
 |----|-----|-----|
 |1.| Weight of machine|	should be as minimum as possible for easy transportation|
 |2.| durability	|The machine should work fine for 3 hours |
-|3.| Cost |Should be built within 4000  budget|
-|4.| Materials to be used |Materials used to build, must and light weight|
-|5.| User interface |Easy to use (semiautomatic)|
+|3.| Cost |Should be built within 4000  budget||
+|4.| User interface |Easy to use (semiautomatic)|
 
 ## 2.3 Identifying clients objectives
                                             Table 3 : Objectives identified 
