@@ -46,7 +46,7 @@ Design a semi-automatic metal sorting machine which is portable, compact, easy t
 
 ## Problem definition version 1.2
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal. It should weigh within 3 kg so that it can be easily carried .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight so that it shouldn't be heavy .The materials used must harmless .It should process and give result in less and specied time.
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal. It should weigh within 3 kg so that it can be easily carried .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight so that it shouldn't be heavy .The materials used must harmless .It should process and give result in less and specified time.
 
 ## 2.5 Establish function
                                         Table no. 5 Identified functions
@@ -56,9 +56,9 @@ Design a semi-automatic metal sorting machine which is portable, compact, easy t
 |2.| Move the metals in or out|
 |3.| Sort the metals |
 |4.| Indicate launch and completion of task|
-|5.| Hold the sorted metals and copper of different sizes in different compartments|
-|6.| Display the no. of sorted metals in each compartment|
+|5.| Hold the sorted metals of in different compartments|
+|6.| Display the quantity of sorted metal|
 
 ## Problem definition version 1.3
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal according to size. It should weigh 2 kg .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight .The machine must be built by harmless materials .It should sort and display the quantity of sorted metal in less time .The machine should work fine for 2 hours straight usage .It will hold ,sense, sort metals and also should be able to process metals in\out the machine . It should also collect the sorted metal in different compartment and should display the quantity of metal sorted.
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal mixture. It should weigh 3 kg .Should be of 1.5 cubic feet dimensions . The materials used should be light weight .The machine must be built by harmless materials .It should sort and display the quantity of sorted metal in less time .The machine should work fine for 2 hours straight usage .It will hold ,sense, sort metals and also should be able to process metals in\out the machine . It should also collect the sorted metal in different compartment and should display the quantity of metal sorted.
