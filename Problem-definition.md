@@ -3,14 +3,13 @@
 |1.| Should the machine be automatic or manual ?| The machine should be semiautomatic|	Objective|
 |2.| Which type of materials to be sorted specifically ?|metals |Function|
 |3.| Machine should be fixed or portable ?|The Machine should be portable| Objective|
-|4.| What should be the maximum weight of the machine ?| Less then 5 kg	|Constraint|
-|5.| What should be the size of the machine ?| Dimensions : 2.5 ft X 1.5 ft X 1.7 ft| Constraint|
+|4.| What should be the maximum weight of the machine ?| Less then 3 kg	|Constraint|
+|5.| What should be the size of the machine ?| Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
 |6.| Should the machine interface be user friendly ?|Yes| Objective|
-|7.| How many metal object should be sorted in one minute |20 to 30 |Constraint|
-|8.| Should any type of indicator be added to machine ?	|It must have an indicator or a buzzer to indicate the completion of sorting |Function|
-|9.|How much machine can cost?  |within 4000 - 5000	Constraint|
-|10.| A counter sensor should be added ? |Yes, a counter is must , to indicate no. of metals and copper sorted |Function|
-|11.| Any extra features to be added |Should sense the metal |Function|
+|7.| How many metal object should be sorted in one minute |5 to 6 |Constraint|
+|8.|How much machine can cost?  | 4000	Constraint|
+|9.| A counter sensor should be added ? |Yes, a counter is must , to indicate quantity of metals sorted |Function|
+
 
 ## 2.2 Basic survey and requirements
                                    Table 2. Observation from a literature survey
