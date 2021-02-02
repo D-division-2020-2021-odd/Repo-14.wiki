@@ -52,11 +52,9 @@ Design a semi-automatic metal sorting machine which is portable, compact, easy t
 |Si no.| Functions|
 |----|----|
 |1.| sense the metals |
-|2.| Move the metals in or out|
-|3.| Sort the metals |
-|4.| Indicate launch and completion of task|
-|5.| Hold the sorted metals of in different compartments|
-|6.| Display the quantity of sorted metal|
+|2.| Sort the metals |
+|3.|Hold the sorted metals of in different compartments|
+|4.|Display the quantity of sorted metal |
 
 ## Problem definition version 1.3
 
