@@ -15,3 +15,4 @@ CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 
 # 3.2 FUNCTIONAL TREE
 ![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/Capture.PNG?raw=true)
+![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/CA%202.PNG?raw=true)
