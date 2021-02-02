@@ -8,12 +8,12 @@
 |6.| Should the machine interface be user friendly ?|Yes| Objective|
 |7.| How many metal object should be sorted in one minute |5 to 6 |Constraint|
 |8.|How much machine can cost?  | 4000	Constraint|
-|9.| A counter sensor should be added ? |Yes, a counter is must , to indicate quantity of metals sorted |Function|
-
 
 ## 2.2 Basic survey and requirements
+
                                    Table 2. Observation from a literature survey
-|Srl no.| Observation from surveys| Requirements|
+
+|Si no.| Observation from surveys| Requirements|
 |----|-----|-----|
 |1.| Weight of machine|	should be as minimum as possible for easy transportation|
 |2.| durability	|The machine should work fine for 3 hours |
@@ -29,32 +29,32 @@
 |2.| Semi-automatic|
 |3.| User-friendly|
 |4.| Compact|
-5.  Accurate result
+|5.| Accurate result|
+
 ## Problem definition version 1.1
 
 Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal and also display the quantity of metal sorted.
 
 ## 2.4 Identified constraints
                                           Table no. 4 Identified Constraints
-|Srl no.| Constraints|
+|Si no.| Constraints|
 |----|------|
 |1.| Machine should weigh within 3 kg|
 |2.| Dimension : 1.5 cubic ft|
-
 |3.| Cost must be within 4000
 |4.| Materials used must be harmless|
 
 ## Problem definition version 1.2
 
-Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal. It should weigh within 3 kg so that it can be easily carried .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight so that it shouldn't be heavy.The materials used must harmless .It should process and give result in less and specied time.
+Design a semi-automatic metal sorting machine which is portable, compact, easy to use and is able to do accurate sorting of metal. It should weigh within 3 kg so that it can be easily carried .Should be of 1.5-1.9 cubic feet dimensions . The materials used should be light weight so that it shouldn't be heavy .The materials used must harmless .It should process and give result in less and specied time.
 
 ## 2.5 Establish function
                                         Table no. 5 Identified functions
-|Srl no.| Functions|
+|Si no.| Functions|
 |----|----|
 |1.| sense the metals |
-|2.| Move the metals and copper in or out|
-|3.| Sort the metals and copper|
+|2.| Move the metals in or out|
+|3.| Sort the metals |
 |4.| Indicate launch and completion of task|
 |5.| Hold the sorted metals and copper of different sizes in different compartments|
 |6.| Display the no. of sorted metals in each compartment|
