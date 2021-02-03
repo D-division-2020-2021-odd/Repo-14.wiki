@@ -1,13 +1,13 @@
 |Sl.no|	Question |Answer |Objective\function\constraint|
 |-----|-------|----|-----|
-|1.| Should the machine be automatic or manual ?| The machine should be semiautomatic|	Objective|
-|2.| Which type of materials to be sorted specifically ?|metals |Function|
-|3.| Machine should be fixed or portable ?|The Machine should be portable| Objective|
-|4.| What should be the maximum weight of the machine ?| Less then 3 kg	|Constraint|
-|5.| What should be the size of the machine ?| Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
+|1.| The machine should be automatic or manual ?| The machine should be automatic|	Objective|
+|2.|what kind of materials should be sorted |metals |Function|
+|3.| Machine should be portable ?|yes, the machine should be portable| Objective|
+|4.| What must be the weight of the machine ?| Less then 3 kg	|Constraint|
+|5.| What must be the size of the machine ?| Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
 |6.| Should the machine interface be user friendly ?|Yes| Objective|
 |7.| How many metal object should be sorted in one minute |5 to 6 |Constraint|
-|8.|How much machine can cost?  | 4000	|Constraint|
+|8.| what must be the cost  | 4000	|Constraint|
 
 ## 2.2 Basic survey and requirements
 
