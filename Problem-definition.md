@@ -1,8 +1,8 @@
 |Sl.no|	Question |Answer |Objective\function\constraint|
 |-----|-------|----|-----|
 |1.| The machine should be automatic or manual ?| The machine should be automatic|	Objective|
-|2.|what kind of materials should be sorted |metals |Function|
-|3.| Machine should be portable ?|yes, the machine should be portable| Objective|
+|2.| Machine should be portable ?|yes, the machine should be portable| Objective
+|3.| what kind of materials should be sorted |metals |Function|
 |4.| What must be the weight of the machine ?| Less then 3 kg	|Constraint|
 |5.| What must be the size of the machine ?| Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
 |6.| Should the machine interface be user friendly ?|Yes| Objective|
@@ -15,20 +15,20 @@
 
 |Si no.| Observation from surveys| Requirements|
 |----|-----|-----|
-|1.| Weight of machine|	should be as minimum as possible for easy transportation|
-|2.| durability	|The machine should work fine for 3 hours |
+|1.| Weight of machine|	should be as minimum as possible within 3kg|
+|2.| durability	|The machine should work for 3 hours |
 |3.| Cost |Should be built within 4000  budget||
-|4.| User interface |Easy to use (semiautomatic)|
+|4.| User interface |Easy to use |
 
 ## 2.3 Identifying clients objectives
                                             Table 3 : Objectives identified 
 |Si no.| Objectives|
 |----|----|
 |1.| Portable|
-|2.| Semi-automatic|
+|2.|Accurate result|
 |3.| User-friendly|
 |4.| Compact|
-|5.| Accurate result|
+|5.|automatic|
 
 ## Problem definition version 1.1
 
