@@ -28,3 +28,5 @@ CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 ##  Establishing means -Morphological Chart
 
 ### Concept Generation
+concept 1.
+![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/abhi.jpeg?raw=true)
