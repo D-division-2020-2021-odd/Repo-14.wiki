@@ -1,11 +1,11 @@
 ## Assign Weightage for Stated Objects
 |Objectives| Weightage|
 |----|-----|
-|Safety| |
-|Ease of use| |
-|Portability| |
-|Use of standard parts|	|
-|Cost| |
+|Safety|8 |
+|Ease of use|8 |
+|Portability|7 |
+|Use of standard parts|5	|
+|Cost|5 |
 # PUGH Chart
 |Objectives| Weightage|	Design 1| Design 2| Design 3| Design 4|
 |------|-----|-----|-----|----|-----|
