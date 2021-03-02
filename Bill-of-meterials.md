@@ -13,3 +13,4 @@
 |10|(male to male, female  & female to female, male) wire|-|supply the current |2 bundle | 100|
 |11|dc motor|-||4|150|
 # flow chart 
+![](https://github.com/D-division-2020-2021-odd/Repo-14/blob/main/CA.PNG?raw=true)
