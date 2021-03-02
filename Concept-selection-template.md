@@ -22,11 +22,11 @@
 ## Justification:
 |Design Idea No| Objective| Score Given| Justification|
 |------|-----|-----|----|
-||Safety||It|		
-||Ease of use|	||	
-|1.| Portability|	||	
-||Use of standard parts	|||	
-||Cost|	||	
+||Safety||It is safe.|		
+||Ease of use|	|Can be used easily.|	
+|1.| Portability|	|Not portable.|	
+||Use of standard parts	||Good standard.|	
+||Cost|	|Expensive.|	
 |----|----|----|----|
 ||Safety||It is safer.|	
 ||Ease of use||It can be used easily.|		
