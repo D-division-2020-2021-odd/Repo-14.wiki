@@ -12,3 +12,4 @@
 |9|switch|plastic |-|1|RS 25|
 |10|(male to male, female  & female to female, male) wire|-|supply the current |2 bundle | 100|
 |11|dc motor|-||4|150|
+# flow chart 
