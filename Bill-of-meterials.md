@@ -1,4 +1,4 @@
-# Bill Of Materials
+``# Bill Of Materials
 | si.no|  part name| Material with which the part is made up of| specification of the part| quantity required| cost|
 |----|----|-----|------|----|----|
 |1|conveyor belt| rubber belt|-|1| Rs300|
